@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style-dark.css">
+</head>
+<body>
+    <div class="doodles" aria-hidden="true">
+        <span class="doodle d1">✦</span>
+        <span class="doodle d2">🪙</span>
+        <span class="doodle d3">✧</span>
+        <span class="doodle d4">💸</span>
+        <span class="doodle d5">✦</span>
+        <span class="doodle d6">💰</span>
+    </div>
+    <h1>Expense Tracker</h1>
+    <hr>
+    <div id="container">
+        <div id="employee">
+            <label for="employee">Employee:</label>
+            <input type="text" id="employee" name="employee" required>
+        </div>
+        <br>
+        <div id="employee-id-section">
+            <label for="employee-id">Employee ID:</label>
+            <input type="text" id="employee-id" name="employee-id" required>
+        </div>
+        <br>
+        <div id="department-section">
+            <label for="department">department:</label>
+            <input type="text" id="department" name="department" required>
+        </div>
+        <div class="stats-row">
+            <div class="stat-card income">
+                <span class="stat-label">Total Income</span>
+                <span class="stat-value">$0.00</span>
+            </div>
+            <div class="stat-card expense">
+                <span class="stat-label">Total Expenses</span>
+                <span class="stat-value">$0.00</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Balance</span>
+                <span class="stat-value">$0.00</span>
+            </div>
+        </div>
+        <br>
+    <form id="expense-form">
+        <label for="description">Description:</label>
+        <input type="text" id="description" name="description" required>
+        <br>
+
+        <label for="amount">Amount:</label>
+        <input type="number" id="amount" name="amount" required>
+        <br>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required>
+        <br>
+
+        <label for="category">Category:</label>
+        <select id="category" name="category">
+            <option value="Travel">Travel</option>
+            <option value="Food">Food</option>
+            <option value="Accommodation">Accommodation</option>
+            <option value="Other">Other</option>
+        </select>
+        <br>
+
+        <label for="currency">Currency:</label>
+        <select id="currency" name="currency">
+            <option value="$">USD ($)</option>
+            <option value="₨">PKR (₨)</option>
+        </select>
+        <br>
+
+        <label for="receipt">Upload Receipt:</label>
+        <input type="file" id="receipt" name="receipt" required>
+        <br>
+
+        <label for="type">Type:</label>
+        <select id="type" name="type">
+            <option value="Income">Income</option>
+            <option value="Expenses">Expenses</option>
+        </select>
+        <br>
+
+        <button type="submit">Add Expense</button>
+
+        <div class="total-section">
+            <br>
+            Grand Total: <span id="grand-total-currency">$</span><span id="grand-total">0.00</span>
+        </div>
+    </form>
+    <table>
+<thead>
+    <tr>
+        <th>Description</th>
+        <th>Amount</th>
+        <th>Date</th>
+        <th>Category</th>
+         </tr>
+        </thead>
+    <tbody id="Expenses-table">
+    </tbody>
+</table>
+</div>
+</body>
+</html>
