@@ -2,13 +2,25 @@
 
 A dark-themed expense & income tracker built with vanilla HTML, CSS, and JavaScript.
 
+Inspired by a standard company expense report format (employee info + itemized expense table with category subtotals), reworked into an interactive dark-mode web app.
+
 ## Features
 
+### ✅ Done
+- Employee info section (Name, Employee ID, Department)
+- Live summary cards for Total Income, Total Expenses, and Balance
 - Log income/expense entries with description, amount, date, category, and currency
 - Category tags (Travel, Food, Accommodation, Other) with color-coded dots
 - USD / PKR currency support
-- Live summary cards for Total Income, Total Expenses, and Balance
-- Fully responsive dark UI with subtle animated background
+- Fully responsive dark UI with subtle animated background and floating doodles
+- Form submit handler (prevents page reload, ready for logic to build on)
+
+### 🚧 Planned
+- Read form values and add new entries as rows in the table
+- Calculate and update Grand Total dynamically (Income adds, Expenses subtract)
+- Delete button per row
+- Persist data using `localStorage`
+- Category breakdown / percentage insights
 
 ## Tech Stack
 
@@ -19,15 +31,15 @@ A dark-themed expense & income tracker built with vanilla HTML, CSS, and JavaScr
 ## Getting Started
 
 ```bash
-git clone https://github.com/savairaameer0-dot/expense-tracker.git
+git clone https://github.com/savairaameer0-dot/Expense-Tracker.git
 ```
 
 Open `index.html` in your browser. No install, no build step.
 
 ## Status
 
-🚧 **In progress.** UI and styling are complete. JavaScript logic (form handling, dynamic table rows, live totals, delete, and persistence) is currently being built.
+🚧 **In progress.** UI and styling are complete, and the form no longer reloads the page on submit. Next up: reading form values, building table rows, and calculating live totals.
 
-## Notes
+## A note on how this was built
 
-Built as a learning project — plain JS, no libraries, to practice core fundamentals (DOM manipulation, events, arrays/objects, array methods).
+This is a learning project — I'm building it step by step, committing something small every day to improve my skills in HTML, CSS, and JavaScript.
