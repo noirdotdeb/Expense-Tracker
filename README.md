@@ -15,9 +15,9 @@ Inspired by a standard company expense report format (employee info + itemized e
 - Fully responsive dark UI with subtle animated background and floating doodles
 - Form submit handler (prevents page reload, ready for logic to build on)
 - Read form input values on submit
+- Add new entries as rows in the table
 
 ### 🚧 Planned
-- Add new entries as rows in the table
 - Calculate and update Grand Total dynamically (Income adds, Expenses subtract)
 - Delete button per row
 - Persist data using `localStorage`
@@ -39,7 +39,7 @@ Open `index.html` in your browser. No install, no build step.
 
 ## Status
 
-🚧 **In progress.** UI and styling are complete, and the form no longer reloads the page on submit. Next up: reading form values, building table rows, and calculating live totals.
+🚧 **In progress.** UI and styling are complete, the form no longer reloads the page on submit, form values are read correctly, and new entries are now inserted as real rows in the table. Next up: calculating live totals and grand total.
 
 ## A note on how this was built
 
