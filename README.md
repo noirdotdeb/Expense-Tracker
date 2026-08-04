@@ -14,9 +14,10 @@ Inspired by a standard company expense report format (employee info + itemized e
 - USD / PKR currency support
 - Fully responsive dark UI with subtle animated background and floating doodles
 - Form submit handler (prevents page reload, ready for logic to build on)
+- Read form input values on submit
 
 ### 🚧 Planned
-- Read form values and add new entries as rows in the table
+- Add new entries as rows in the table
 - Calculate and update Grand Total dynamically (Income adds, Expenses subtract)
 - Delete button per row
 - Persist data using `localStorage`
