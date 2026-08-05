@@ -16,9 +16,10 @@ Inspired by a standard company expense report format (employee info + itemized e
 - Form submit handler (prevents page reload, ready for logic to build on)
 - Read form input values on submit
 - Add new entries as rows in the table
+- Calculate and update live totals for Total Income, Total Expenses, and Balance (with floating-point rounding fix)
+- Fixed duplicate ID bug on employee section (accessibility fix)
 
 ### 🚧 Planned
-- Calculate and update Grand Total dynamically (Income adds, Expenses subtract)
 - Delete button per row
 - Persist data using `localStorage`
 - Category breakdown / percentage insights
@@ -39,7 +40,7 @@ Open `index.html` in your browser. No install, no build step.
 
 ## Status
 
-🚧 **In progress.** UI and styling are complete, the form no longer reloads the page on submit, form values are read correctly, and new entries are now inserted as real rows in the table. Next up: calculating live totals and grand total.
+🚧 **In progress.** UI, styling, form submission, table rows, and live stat card totals are all working. Next up: delete buttons and persisting data with `localStorage`.
 
 ## A note on how this was built
 

@@ -1,3 +1,4 @@
+
 :root {
   --bg: #0C0420;
   --card: #170B2E;
@@ -13,7 +14,7 @@
   --text-faint: #7C6A87;
 
   --income: #6FC9A8;
-  --expense:  #E08890;
+  --expense: #E08890;
 
   --dot-travel: #9F6496;
   --dot-food: #D391B0;
@@ -57,6 +58,7 @@ body {
   100% { background-position: 0 0, 0 0, 90px 90px, -90px 150px; }
 }
 
+
 .doodles {
   position: fixed;
   inset: 0;
@@ -98,6 +100,7 @@ h1, hr, #container {
   position: relative;
   z-index: 1;
 }
+
 
 h1 {
   font-family: var(--font-display);
@@ -142,7 +145,7 @@ hr {
   padding: 32px;
 }
 
-#employee,
+#employee-section,
 #employee-id-section,
 #department-section {
   display: inline-block;
@@ -156,7 +159,7 @@ hr {
   margin-right: 0;
 }
 
-#employee label,
+#employee-section label,
 #employee-id-section label,
 #department-section label {
   display: block;
@@ -169,7 +172,7 @@ hr {
   margin-bottom: 6px;
 }
 
-#employee input,
+#employee-section input,
 #employee-id-section input,
 #department-section input {
   width: 100%;
@@ -335,6 +338,7 @@ button[type="submit"]:active {
 .dot-other          { background: var(--dot-other); }
 
 
+
 .total-section {
   flex-basis: 100%;
   margin-top: 8px;
@@ -356,6 +360,7 @@ button[type="submit"]:active {
   border-bottom: 2px solid var(--accent);
   padding-bottom: 2px;
 }
+
 
 
 table {
@@ -452,9 +457,8 @@ tbody td {
 }
 
 
-
 @media (max-width: 640px) {
-  #employee,
+  #employee-section,
   #employee-id-section,
   #department-section {
     width: 100%;
