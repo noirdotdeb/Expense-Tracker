@@ -33,17 +33,9 @@
             <input type="text" id="department" name="department" required>
         </div>
         <div class="stats-row">
-            <div class="stat-card income">
-                <span class="stat-label">Total Income</span>
-                <span class="stat-value" id="total-income">$0.00</span>
-            </div>
             <div class="stat-card expense">
                 <span class="stat-label">Total Expenses</span>
                 <span class="stat-value" id="total-expenses">$0.00</span>
-            </div>
-            <div class="stat-card">
-                <span class="stat-label">Balance</span>
-                <span class="stat-value" id="balance">$0.00</span>
             </div>
         </div>
         <br>
@@ -80,13 +72,6 @@
         <input type="file" id="receipt" name="receipt" required>
         <br>
 
-        <label for="type">Type:</label>
-        <select id="type" name="type">
-            <option value="Income">Income</option>
-            <option value="Expenses">Expenses</option>
-        </select>
-        <br>
-
         <button type="submit">Add Expense</button>
 
         <div class="total-section">
@@ -101,6 +86,7 @@
         <th>Amount</th>
         <th>Date</th>
         <th>Category</th>
+        <th></th>
          </tr>
         </thead>
     <tbody id="Expenses-table">
