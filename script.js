@@ -16,6 +16,7 @@ form.addEventListener("submit", function(event) {
     const date = document.getElementById("date").value;
     const category = document.getElementById("category").value;
     const currency = document.getElementById("currency").value;
+    const type = document.getElementById("type").value;
 
     const row = document.createElement("tr");
 
@@ -29,7 +30,7 @@ form.addEventListener("submit", function(event) {
         <td>${currency}${amount}</td>
         <td>${date}</td>
         <td>${category}</td>
-        <td><button type="button" class="delete-btn">Delete</button></td>
+        <td><button class="delete-btn" data-amount="${amount}" data-type="${type}">Delete</button></td>
     `;
     document.getElementById("Expenses-table").appendChild(row);
 
